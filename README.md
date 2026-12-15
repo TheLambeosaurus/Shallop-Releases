@@ -2,7 +2,7 @@
 
 Shallop lets nearby devices exchange encrypted messages without a cellular connection or an internet account.
 
-[Browse releases and download files](https://github.com/t1miller/Shallop-Releases/releases)
+[Browse releases and download files](https://github.com/TheLambeosaurus/Shallop-Releases/releases)
 
 Each release lists the files available for one product. Choose the version and platform you need under **Assets**. The automatic GitHub source archives contain only this repository’s documentation.
 
