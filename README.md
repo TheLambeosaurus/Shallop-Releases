@@ -2,22 +2,20 @@
 
 Shallop lets nearby devices exchange encrypted messages without a cellular connection or an internet account.
 
-[Browse releases and download files](https://github.com/TheLambeosaurus/Shallop-Releases/releases)
+## Install on Android
 
-Each release lists the files available for one product. Choose the version and platform you need under **Assets**. The automatic GitHub source archives contain only this repository’s documentation.
+Shallop needs **Android 10 or newer**. You don't need a GitHub account or a signing key.
 
-## Apps
+1. On your phone, open [Shallop releases](https://github.com/TheLambeosaurus/Shallop-Releases/releases). Choose the app release marked **Latest**. If you don't see an app release yet, there isn't a stable download available.
+2. Tap **Download the signed APK**. Under **Assets**, the same file ends in `-android.apk`.
+3. Open the download. If prompted, allow the browser or Files app to install from this source, then tap **Install**. You can turn that permission off afterward. Keep Play Protect enabled.
+4. Open Shallop and grant the permissions it requests to find nearby devices.
 
-App releases have tags like `v1.2.0`. A suffix such as `-rc.1` marks a prerelease.
+**Share with a nearby friend.** If you installed the APK, open **Settings → Share Shallop → Send** and choose Quick Share. Your friend can open the file on their Android phone and follow steps 3 and 4. Only accept an installer from someone you trust.
 
-| Device | Download and installation |
-| --- | --- |
-| Android 10 or later | Open the signed `android.apk` on your phone and approve the installation. An AAB is a store submission package. |
-| Android test build | A `test-only.apk` installs separately from the regular app. Each test build has a new key. Back up your identity and data before uninstalling a previous test build. |
-| Apple silicon Mac, macOS 14 or later | Open the DMG and drag Shallop into Applications, or extract the ZIP. Ad hoc builds lack Apple notarization and macOS may block them. |
-| iPhone or iPad, iOS 16 or later | An IPA labeled `requires-signing` needs Apple provisioning and signing for both the app and the PageExtractor extension before it can be installed. |
-| iOS Simulator | On an Apple silicon Mac, extract the Simulator ZIP, start an iPhone Simulator and run `xcrun simctl install booted MeshChat.app` in the extracted folder. |
-| Pebble | Open the app and watchface PBW files in the Pebble phone app. Stock watches need only the PBWs. |
+**To update**, open the newer APK and tap **Update**. Keep your existing installation so you keep your local data. If Android reports a signature conflict, back up your identity and messages before removing any old build.
+
+App tags look like `v1.2.0`. A suffix such as `-rc.1` marks a preview. The **Source code** archives contain only documentation. The checksum is optional. There is currently no public iPhone or Mac installer here.
 
 ## Other products
 
