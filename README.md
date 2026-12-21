@@ -2,6 +2,8 @@
 
 Shallop lets nearby devices exchange encrypted messages without a cellular connection or an internet account.
 
+Read the [Shallop cryptographic protocol specification](PROTOCOL.md) for message formats, key schedules, radio sessions and device transfers.
+
 ## Install on Android
 
 Shallop needs **Android 10 or newer**. You don't need a GitHub account or a signing key.
